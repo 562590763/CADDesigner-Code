@@ -1,0 +1,13 @@
+# make_segment_rwire
+
+## API Definition
+
+```python
+def make_segment_rwire(start: Tuple[float, float, float], end: Tuple[float, float, float]) -> Wire
+```
+
+*Source: operations.py*
+
+## Description
+
+Create a wire containing a single straight segment.

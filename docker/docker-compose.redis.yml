@@ -1,0 +1,21 @@
+services:
+  # Start Redis only for local development integration.
+  simplecad_redis_dev:
+    image: redis:7-alpine
+    container_name: simplecad_redis_dev
+    restart: unless-stopped
+    ports:
+      - "9736:9736"
+    volumes:
+      - simplecad_redis_data:/data/simplecad_redis
+      - ./redis.conf:/usr/local/etc/redis/redis.conf:ro
+    command: redis-server /usr/local/etc/redis/redis.conf
+    healthcheck:
+      test: ["CMD", "redis-cli", "-p", "9736", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  simplecad_redis_data:
+    driver: local

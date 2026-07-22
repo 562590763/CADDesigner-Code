@@ -1,0 +1,52 @@
+{
+  "volc_engine": [
+    {
+      "model_name": "deepseek-v3-250324",
+      "api_keys": [
+        "your_keys"
+      ],
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3/",
+      "max_retries": 3,
+      "retry_delay": 1
+    },
+    {
+      "model_name": "doubao-1-5-pro-32k-250115",
+      "api_keys": [
+        "your_keys"
+      ],
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3/",
+      "max_retries": 3,
+      "retry_delay": 1
+    }
+  ],
+  "openrouter": [
+    {
+      "model_name": "z-ai/glm-5",
+      "api_keys": [
+        "your_keys"
+      ],
+      "base_url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "model_name": "google/gemini-3.1-pro-preview",
+      "api_keys": [
+        "your_keys"
+      ],
+      "base_url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "model_name": "anthropic/claude-sonnet-4.6",
+      "api_keys": [
+        "your_keys"
+      ],
+      "base_url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "model_name": "google/gemini-3-flash-preview",
+      "api_keys": [
+        "your_keys"
+      ],
+      "base_url": "https://openrouter.ai/api/v1"
+    }
+  ]
+}
