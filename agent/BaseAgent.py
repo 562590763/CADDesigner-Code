@@ -289,7 +289,7 @@ class BaseAgent(ABC):
         dir_path = os.path.dirname(file_path)
         if dir_path:
             os.makedirs(dir_path, exist_ok=True)
-        with open(file_path, "w", encoding="utf-8") as f:
+        with open(file_path, "w", encoding="utf-8", errors="replace") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
 
     def import_conversation(self, file_path: str, merge: bool = False) -> None:
